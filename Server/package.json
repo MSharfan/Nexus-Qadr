@@ -19,11 +19,15 @@
     "jsonwebtoken": "^9.0.2",
     "multer": "^2.0.2",
     "multer-storage-cloudinary": "^2.2.1",
-    "nodemailer": "^9.0.5",
+    "nodemailer": "^10.6.2",
     "pg": "^8.16.3",
     "resend": "^6.26.0"
   },
   "devDependencies": {
     "nodemon": "^1.14.10"
+  },
+  "allowScripts": {
+    "bcrypt@6.0.0": true,
+    "nodemon@1.19.4": true
   }
 }
